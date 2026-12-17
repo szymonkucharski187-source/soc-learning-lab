@@ -30,10 +30,10 @@ learning, practical exercises and laboratory projects.
 
 * \[ ] Networking fundamentals
 * \[ ] Linux fundamentals
-* \[ ]Windows Event Log analysis
+* \[ ] Windows Event Log analysis
 * \[ ] SIEM fundamentals
-* \[ ]Security alert triage
-* \[ ]Incident investihation
+* \[ ] Security alert triage
+* \[ ] Incident investihation
 * \[ ] Python for cybersecurity
 
 
